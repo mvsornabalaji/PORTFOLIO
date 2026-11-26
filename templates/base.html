@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}M.Sorna Balaji | Web Developer & Railway Signalling Professional{% endblock %}</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Official Portfolio of M. Sorna Balaji - Web Developer, Python & PHP Specialist, and Railway Signalling Engineering Professional experienced in TCAS/Kavach & Electronic Interlocking.">
+  <meta name="keywords" content="M. Sorna Balaji, Web Developer, Python Developer, Django, PHP, Railway Signalling, TCAS, Kavach, Electronic Interlocking, MySQL, Portfolio">
+  <meta name="author" content="Sorna Balaji">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="M.Sorna Balaji | Portfolio">
+  <meta property="og:description" content="Web Developer & Railway Signalling Engineering Professional specializing in Python, Django, PHP, TCAS/Kavach & Electronic Interlocking.">
+  <meta property="og:image" content="{{ url_for('static', filename='images/og_preview.jpg') }}">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <!-- Ambient Glow Canvas -->
+  <div class="ambient-glow">
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+    <div class="glow-orb glow-orb-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="{{ url_for('main.index') }}" class="logo">
+        <div class="logo-badge">SB</div>
+        <span>M.<span class="gradient-text">Sorna Balaji</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#railway" class="nav-link">Railway</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        {% if session.get('admin_user_id') %}
+          <a href="{{ url_for('admin.dashboard') }}" class="btn btn-primary btn-sm"><i class="fas fa-user-shield"></i> Admin</a>
+        {% endif %}
+        <button id="mobileMenuToggle" class="mobile-menu-toggle" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Flash Messages Alert -->
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div class="container" style="margin-top: 5.5rem; position: relative; z-index: 100;">
+        {% for category, message in messages %}
+          <div class="form-alert {{ category }}" style="display: block;">
+            <i class="fas fa-info-circle"></i> {{ message }}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <!-- Main Content -->
+  <main>
+    {% block content %}
+    {% if error_code %}
+      <section class="section" style="padding-top: 10rem; text-align: center;">
+        <div class="container">
+          <h1 style="font-size: 5rem;" class="gradient-text">{{ error_code }}</h1>
+          <h2>{{ error_message }}</h2>
+          <p style="color: var(--text-muted); margin-top: 1rem;">The page you are looking for might have been removed or is temporarily unavailable.</p>
+          <a href="{{ url_for('main.index') }}" class="btn btn-primary" style="margin-top: 2rem;"><i class="fas fa-home"></i> Return to Portfolio</a>
+        </div>
+      </section>
+    {% endif %}
+    {% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#railway">Railway Engineering</a>
+        <a href="#contact">Contact</a>
+        <a href="{{ url_for('admin.login') }}">Admin Login</a>
+      </div>
+      <p>&copy; 2026 <strong>M. Sorna Balaji</strong>. All rights reserved. Built with Python, Glassmorphic CSS.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" class="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Custom JavaScript -->
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

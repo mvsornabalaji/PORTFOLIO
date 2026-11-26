@@ -1,0 +1,624 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section id="home" class="hero-section">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="status-badge">
+          <span class="status-dot"></span> Available for Web Dev & Railway Signalling Roles
+        </div>
+        <h1>Hi, I'm <span class="gradient-text">Sorna Balaji</span></h1>
+        
+        <div class="typing-container">
+          <i class="fas fa-code"></i> <span id="typingText"></span><span class="typing-cursor"></span>
+        </div>
+
+        <p class="hero-description">
+          I am a skilled and motivated <strong>Web Developer</strong> and <strong>Railway Signalling Engineering professional</strong> experienced in developing responsive web applications and understanding railway signalling systems. I work with HTML, CSS, JavaScript, Python, Django, PHP, MySQL, and related technologies. I am passionate about developing practical software solutions and continuously learning new technologies.
+        </p>
+
+        <div class="hero-buttons">
+       <a href="{{ url_for('main.download_resume') }}" class="btn btn-primary">
+    <i class="fas fa-file-download"></i> Download Resume
+</a>
+          <a href="#projects" class="btn btn-secondary">
+            <i class="fas fa-project-diagram"></i> View Projects
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/mvsornabalaji" target="_blank" class="social-icon" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/sornabalaji" target="_blank" class="social-icon" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:mvsornabalaji@gmail.com" class="social-icon" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+919585740928" class="social-icon" title="Phone">
+            <i class="fas fa-phone-alt"></i>
+          </a>
+        </div>
+      </div>
+
+     <div class="hero-visual"> 
+  <div class="avatar-wrapper"> 
+    <div class="avatar-frame"> 
+      <div class="avatar-inner"> 
+
+        <!-- Profile Image -->
+        <div class="profile-image">
+          <img src="/static/resume/balaji.jpg" alt="Sorna Balaji">
+        </div>
+
+        <h3 style="font-size: 1.4rem; font-weight: 700;">
+          Sorna Balaji
+        </h3>
+
+        <p style="color: var(--accent-cyan); font-size: 0.9rem; font-family: 'Fira Code', monospace;">
+          Full-Stack & Signalling
+        </p>
+
+      </div> 
+    </div> 
+
+    <div class="tech-badge-pill badge-top-left"> 
+      <i class="fab fa-python" style="color: #3776ab;"></i> Python / Django 
+    </div> 
+
+    <div class="tech-badge-pill badge-bottom-right"> 
+      <i class="fas fa-train" style="color: var(--accent-cyan);"></i> TCAS / Kavach 
+    </div> 
+  </div> 
+</div>
+  <div class="scroll-indicator">
+    <div class="mouse-icon"><div class="mouse-wheel"></div></div>
+    <span>Scroll Down</span>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-subtitle-tag"><i class="fas fa-user-alt"></i> Overview</span>
+      <h2>About <span class="gradient-text">Me</span></h2>
+      <p>Bridging software engineering precision with critical railway signalling domain knowledge.</p>
+    </div>
+
+    <div class="about-grid">
+      <!-- Card 1: Professional Summary -->
+      <div class="glass-card about-card">
+        <div class="about-card-icon"><i class="fas fa-briefcase"></i></div>
+        <h3>Professional Summary</h3>
+        <p>Experienced full-stack web developer proficient in creating scalable backends with Python,Django and PHP Basic, paired with clean, accessible frontends. Proven track record in structuring relational databases and integrating real-time telemetry concepts.</p>
+        <ul class="about-highlights-list">
+          <li><i class="fas fa-check-circle"></i> Clean Code & Modular Architecture</li>
+          <li><i class="fas fa-check-circle"></i> Database Design & RESTful APIs</li>
+        </ul>
+      </div>
+
+      <!-- Card 2: Career Objective -->
+      <div class="glass-card about-card">
+        <div class="about-card-icon"><i class="fas fa-bullseye"></i></div>
+        <h3>Career Objective</h3>
+        <p>To leverage my dual skill set in software development and railway signalling engineering to build robust, high-performance web applications and mission-critical systems that drive efficiency and technological advancement.</p>
+        <ul class="about-highlights-list">
+          <li><i class="fas fa-check-circle"></i> Continuous Technical Growth</li>
+          <li><i class="fas fa-check-circle"></i> Practical Problem Solving</li>
+        </ul>
+      </div>
+
+      <!-- Card 3: Developer Profile & Signalling -->
+      <div class="glass-card about-card">
+        <div class="about-card-icon"><i class="fas fa-subway"></i></div>
+        <h3>Developer Profile & Railway Domain</h3>
+        <p>I am specialized in understanding Indian Railways TCAS (Kavach) and Electronic Interlocking (EI) system verification & testing methodology.</p>
+        <ul class="about-highlights-list">
+          <li><i class="fas fa-check-circle"></i> TCAS/Kavach System Design and Verification</li>
+          <li><i class="fas fa-check-circle"></i> Electronic Interlocking Logic</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Stats Counter -->
+    <div class="stats-counter-grid glass-card" style="margin-top: 3rem;">
+      <div class="stat-item">
+        <div class="stat-number" data-target="5">0</div>
+        <div class="stat-label">Featured Projects</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="10">0</div>
+        <div class="stat-label">Signalling Systems Analyzed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="12">0</div>
+        <div class="stat-label">Core Technologies</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="100">0</div>
+        <div class="stat-label">% Commitment to Excellence</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="section" style="background: rgba(15, 23, 42, 0.4);">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-subtitle-tag"><i class="fas fa-tools"></i> Expertise</span>
+      <h2>Technical <span class="gradient-text">Skills</span></h2>
+      <p>Proficiency across web development frameworks, databases, and railway signalling engineering.</p>
+    </div>
+
+    <div class="skills-category-group">
+      {% for cat, skills in skills_by_cat.items() %}
+        {% if skills %}
+          <div class="glass-card">
+            <h3 style="font-size: 1.3rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+              {% if cat == 'Frontend' %}<i class="fas fa-laptop-code" style="color: var(--accent-cyan);"></i>{% endif %}
+              {% if cat == 'Backend' %}<i class="fas fa-server" style="color: var(--accent-blue);"></i>{% endif %}
+              {% if cat == 'Database' %}<i class="fas fa-database" style="color: var(--accent-purple);"></i>{% endif %}
+              {% if cat == 'Other' %}<i class="fas fa-cubes" style="color: var(--accent-emerald);"></i>{% endif %}
+              {% if cat == 'Railway' %}<i class="fas fa-train" style="color: var(--accent-amber);"></i>{% endif %}
+              {{ cat if cat != 'Railway' else 'Railway Signalling' }}
+            </h3>
+
+            <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+              {% for skill in skills %}
+                <div>
+                  <div class="skill-header">
+                    <div class="skill-info">
+                      <i class="{{ skill.icon }}"></i>
+                      <span>{{ skill.name }}</span>
+                    </div>
+                    <span class="skill-percent">{{ skill.percentage }}%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" data-percent="{{ skill.percentage }}"></div>
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- RAILWAY SIGNALLING SECTION -->
+<section id="railway" class="section railway-section">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-subtitle-tag"><i class="fas fa-subway"></i> Domain Specialization</span>
+      <h2>Railway Signalling <span class="gradient-text">Engineering</span></h2>
+      <p>Specialized domain knowledge in train safety, interlocking logic, and real-time telemetry systems.</p>
+    </div>
+
+    <div class="railway-grid">
+      <!-- TCAS / Kavach Card -->
+      <div class="glass-card railway-card">
+        <div class="railway-card-header">
+          <div class="railway-badge-icon"><i class="fas fa-shield-alt"></i></div>
+          <div>
+            <h3>TCAS / Kavach</h3>
+            <span style="color: var(--accent-cyan); font-size: 0.85rem; font-family: 'Fira Code', monospace;">Automatic Train Protection</span>
+          </div>
+        </div>
+        <p>
+          In-depth knowledge and involvement in the Indian Railways <strong>Train Collision Avoidance System (TCAS / Kavach)</strong>. Experienced in understanding system design architecture, verification protocols, testing methodologies, and safety-critical telemetry data.
+        </p>
+        <ul class="railway-feature-list">
+          <li><i class="fas fa-satellite-dish"></i> Real-time train location and speed tracking</li>
+          <li><i class="fas fa-traffic-light"></i> Signal status interpretation and radio communication data</li>
+          <li><i class="fas fa-exclamation-triangle"></i> Movement authority warning mechanisms</li>
+          <li><i class="fas fa-hand-paper"></i> Automatic braking functionality for collision prevention</li>
+        </ul>
+      </div>
+
+      <!-- Electronic Interlocking Card -->
+      <div class="glass-card railway-card">
+        <div class="railway-card-header">
+          <div class="railway-badge-icon" style="background: var(--gradient-accent);"><i class="fas fa-microchip"></i></div>
+          <div>
+            <h3>Electronic Interlocking (EI)</h3>
+            <span style="color: #e100ff; font-size: 0.85rem; font-family: 'Fira Code', monospace;">Signalling Logic & Validation</span>
+          </div>
+        </div>
+        <p>
+          Experience and understanding of Railway Electronic Interlocking (EI) system interfaces and logic, including system verification, signalling logic validation, interface validation, and testing activities for safe train movements.
+        </p>
+        <ul class="railway-feature-list">
+          <li><i class="fas fa-code-branch"></i> Railway signalling logic table validation & testing</li>
+          <li><i class="fas fa-network-wired"></i> Point machine, signal, and track circuit interface validation</li>
+          <li><i class="fas fa-vial"></i> Factory Acceptance Testing (FAT) & Site Acceptance Testing (SAT)</li>
+          <li><i class="fas fa-file-contract"></i> Safety compliance documentation and verification</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Interactive Live Telemetry Visual Simulation Widget -->
+    <div class="railway-sim-box">
+      <div class="sim-header">
+        <div class="sim-title">
+          <i class="fas fa-satellite"></i> LIVE TCAS / KAVACH TELEMETRY SIMULATION
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span>Aspect:</span>
+          <div class="signal-status-lights">
+            <div class="signal-light red"></div>
+            <div class="signal-light yellow"></div>
+            <div class="signal-light green active"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="telemetry-grid">
+        <div class="telemetry-item">
+          <label>Train Speed</label>
+          <span id="simSpeed">110 km/h</span>
+        </div>
+        <div class="telemetry-item">
+          <label>Signal Status</label>
+          <span id="simSignalText">CLEAR (GREEN)</span>
+        </div>
+        <div class="telemetry-item">
+          <label>Auto-Brake State</label>
+          <span style="color: var(--accent-emerald);">STANDBY (SAFE)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-subtitle-tag"><i class="fas fa-folder-open"></i> Portfolio</span>
+      <h2>Featured <span class="gradient-text">Projects</span></h2>
+      <p>Demonstrating backend power, frontend aesthetics, and domain problem solving.</p>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="Python">Python & Flask</button>
+      <button class="filter-btn" data-filter="PHP">PHP & MySQL</button>
+      <button class="filter-btn" data-filter="Railway">Railway Engineering</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+      {% for proj in projects %}
+        <div class="project-card-wrapper" 
+             data-category="{{ proj.category }}"
+             data-title="{{ proj.title }}"
+             data-description="{{ proj.description }}"
+             data-tech="{{ proj.technologies }}"
+             data-features="{{ proj.features if proj.features else '' }}"
+             data-github="{{ proj.github_url }}"
+             data-demo="{{ proj.demo_url }}">
+
+          <div class="glass-card project-card">
+            <div class="project-thumb">
+              <div class="project-thumb-bg">
+                {% if proj.category == 'Python' %}<i class="fab fa-python"></i>{% endif %}
+                {% if proj.category == 'PHP' %}<i class="fab fa-php"></i>{% endif %}
+                {% if proj.category == 'Railway' %}<i class="fas fa-subway"></i>{% endif %}
+                {% if proj.category == 'JavaScript' %}<i class="fab fa-js-square"></i>{% endif %}
+              </div>
+              <span class="project-category-badge">{{ proj.category }}</span>
+            </div>
+
+            <div class="project-content">
+              <h3>{{ proj.title }}</h3>
+              <p>{{ proj.description }}</p>
+
+              <div class="tech-tags">
+                {% for t in proj.technologies.split(',') %}
+                  <span class="tech-tag">{{ t.strip() }}</span>
+                {% endfor %}
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-project-modal">
+                  <i class="fas fa-eye"></i> Details
+                </button>
+                {% if proj.github_url %}
+                  <a href="{{ proj.github_url }}" target="_blank" class="btn btn-secondary btn-sm" title="View Source Code">
+                    <i class="fab fa-github"></i> GitHub
+                  </a>
+                {% endif %}
+                {% if proj.demo_url %}
+                  <a href="{{ proj.demo_url }}" target="_blank" class="btn btn-secondary btn-sm" title="Live Demo">
+                    <i class="fas fa-external-link-alt"></i> Demo
+                  </a>
+                {% endif %}
+              </div>
+            </div>
+          </div>
+
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT DETAILS MODAL -->
+<div id="projectModal" class="modal-overlay">
+  <div class="glass-card modal-container">
+    <button id="modalCloseBtn" class="modal-close-btn"><i class="fas fa-times"></i></button>
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 0.5rem;">
+      <span id="modalCategory" class="section-subtitle-tag" style="margin-bottom: 0;">Category</span>
+    </div>
+    <h2 id="modalTitle" style="font-size: 1.8rem; margin-bottom: 1rem;">Project Title</h2>
+    <p id="modalDescription" style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.7;">Description</p>
+
+    <h4 style="font-size: 1.1rem; margin-bottom: 0.75rem; color: var(--accent-cyan);">Technologies Used</h4>
+    <p id="modalTech" style="font-family: 'Fira Code', monospace; color: var(--text-main); margin-bottom: 1.5rem; background: rgba(255,255,255,0.05); padding: 8px 14px; border-radius: 8px;"></p>
+
+    <h4 style="font-size: 1.1rem; margin-bottom: 0.75rem; color: var(--accent-cyan);">Key Features</h4>
+    <ul id="modalFeatures" class="railway-feature-list" style="margin-bottom: 2rem;"></ul>
+
+    <div style="display: flex; gap: 1rem;">
+      <a id="modalGithub" href="#" target="_blank" class="btn btn-primary"><i class="fab fa-github"></i> View Repository</a>
+      <a id="modalDemo" href="#" target="_blank" class="btn btn-secondary"><i class="fas fa-external-link-alt"></i> Live Preview</a>
+    </div>
+  </div>
+</div>
+
+<!-- EXPERIENCE SECTION -->
+<section id="experience" class="section" style="background: rgba(15, 23, 42, 0.4);">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-subtitle-tag"><i class="fas fa-history"></i> Career Path</span>
+      <h2>Work <span class="gradient-text">Experience</span></h2>
+      <p>Practical timeline in software development and railway engineering.</p>
+    </div>
+
+    <div class="timeline-grid">
+      <!-- Web Development Column -->
+      <div class="timeline-column">
+        <h3><i class="fas fa-code"></i> Web Development</h3>
+        <div class="timeline-wrapper">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025 - PRESENT</div>
+            <h4>Web & Python Developer Fresher</h4>
+            <div class="timeline-institution">Software Solutions & Web Development</div>
+            <p>Designed and developed full-stack web applications using Python (Django), PHP, MySQL, and JavaScript. Built dynamic REST APIs, implemented role-based authentication, and crafted glassmorphic responsive user interfaces.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Railway Signalling Column -->
+      <div class="timeline-column">
+        <h3><i class="fas fa-train"></i> Railway Signalling</h3>
+        <div class="timeline-wrapper">
+          <div class="timeline-item">
+            <div class="timeline-dot" style="border-color: var(--accent-purple); box-shadow: 0 0 10px var(--accent-purple);"></div>
+            <div class="timeline-date">2025 - PRESENT</div>
+            <h4>Railway Signalling Engineering Professional</h4>
+            <div class="timeline-institution">Railway Signalling & Safety Systems</div>
+            <p>Gained hands-on knowledge in TCAS/Kavach (Automatic Train Protection) and Electronic Interlocking (EI) logic verification. Performed signalling logic validation, interface testing, and telemetry data safety analysis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education" class="section">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-subtitle-tag"><i class="fas fa-graduation-cap"></i> Academic</span>
+      <h2>Education <span class="gradient-text">Background</span></h2>
+      <p>Academic foundation in computer science and advanced computing.</p>
+    </div>
+
+    <div style="max-width: 800px; margin: 0 auto;">
+      <div class="glass-card" style="display: flex; gap: 1.5rem; align-items: flex-start;">
+        <div class="about-card-icon" style="flex-shrink: 0; width: 60px; height: 60px; font-size: 1.8rem; background: rgba(127,0,255,0.15); color: #e100ff;">
+          <i class="fas fa-university"></i>
+        </div>
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 0.5rem;">
+            <h3 style="font-size: 1.5rem;">M.Sc Computer Science</h3>
+            <span style="font-family: 'Fira Code', monospace; color: var(--accent-cyan); font-weight: 700; background: rgba(0,242,254,0.1); padding: 4px 12px; border-radius: 20px;">8.5 / 10 CGPA</span>
+          </div>
+          <h4 style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 1rem;">St. John's College</h4>
+          <p style="color: var(--text-muted); margin-bottom: 1rem;">
+            Specialized in Advanced Data Structures, Python Application Development, Relational Database Systems, Software Engineering Methodologies, and Web Technologies.
+          </p>
+          <div class="tech-tags">
+            <span class="tech-tag">Advanced Python</span>
+            <span class="tech-tag">Database Management</span>
+            <span class="tech-tag">Web Architecture</span>
+            <span class="tech-tag">Software Engineering</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS SECTION -->
+<section id="certifications" class="section" style="background: rgba(15, 23, 42, 0.4);">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-subtitle-tag"><i class="fas fa-certificate"></i> Credentials</span>
+      <h2>Certifications & <span class="gradient-text">Qualifications</span></h2>
+      <p>Verified skills in software frameworks and railway signalling domain.</p>
+    </div>
+
+    <div class="cert-grid">
+      <!-- Cert 1 -->
+      <div class="glass-card cert-card">
+        <div class="cert-icon"><i class="fab fa-python"></i></div>
+        <h4>Python Programming Specialist</h4>
+        <div class="cert-issuer">Python Institute / Professional Academy</div>
+        <div class="cert-date">Issued 2023</div>
+        <button class="btn btn-secondary btn-sm" onclick="alert('Viewing Python Certification Document')"><i class="fas fa-award"></i> View Certificate</button>
+      </div>
+
+      <!-- Cert 2 -->
+      <div class="glass-card cert-card">
+        <div class="cert-icon" style="background: rgba(0,242,254,0.15); color: var(--accent-cyan);"><i class="fas fa-code"></i></div>
+        <h4>Full Stack Web Development</h4>
+        <div class="cert-issuer">Web Tech Certification Body</div>
+        <div class="cert-date">Issued 2023</div>
+        <button class="btn btn-secondary btn-sm" onclick="alert('Viewing Web Dev Certification Document')"><i class="fas fa-award"></i> View Certificate</button>
+      </div>
+
+      <!-- Cert 3 -->
+      <div class="glass-card cert-card">
+        <div class="cert-icon" style="background: rgba(16,185,129,0.15); color: var(--accent-emerald);"><i class="fab fa-php"></i></div>
+        <h4>PHP & MySQL Database Dev</h4>
+        <div class="cert-issuer">Database & Backend Academy</div>
+        <div class="cert-date">Issued 2022</div>
+        <button class="btn btn-secondary btn-sm" onclick="alert('Viewing PHP Certification Document')"><i class="fas fa-award"></i> View Certificate</button>
+      </div>
+
+      <!-- Cert 4 -->
+      <div class="glass-card cert-card">
+        <div class="cert-icon" style="background: rgba(245,158,11,0.15); color: var(--accent-amber);"><i class="fas fa-train"></i></div>
+        <h4>TCAS / Kavach & Signalling Logic</h4>
+        <div class="cert-issuer">Railway Engineering Forum</div>
+        <div class="cert-date">Issued 2023</div>
+        <button class="btn btn-secondary btn-sm" onclick="alert('Viewing Railway Signalling Certification Document')"><i class="fas fa-award"></i> View Certificate</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME SECTION -->
+<section id="resume-section" class="section">
+  <div class="container">
+    <div class="glass-card resume-box">
+      <div style="font-size: 3rem; color: var(--accent-cyan); margin-bottom: 1rem;"><i class="fas fa-file-pdf"></i></div>
+      <h2>Curriculum <span class="gradient-text">Vitae</span></h2>
+      <p>Interested in my complete career details and technical capabilities? Download or view my formal resume below.</p>
+      
+      <div style="display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;">
+          <a href="{{ url_for('main.download_resume') }}" class="btn btn-primary">
+    <i class="fas fa-file-download"></i> Download Resume
+</a>
+          <a href="{{ url_for('main.view_resume') }}" target="_blank" class="btn btn-secondary">
+            <i class="fas fa-external-link-alt"></i> View Resume Online
+          </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section" style="background: rgba(15, 23, 42, 0.4);">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-subtitle-tag"><i class="fas fa-paper-plane"></i> Get In Touch</span>
+      <h2>Contact <span class="gradient-text">Me</span></h2>
+      <p>Have a question, project proposal, or job opportunity? Send me a message!</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="glass-card">
+        <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Contact Information</h3>
+        <p style="color: var(--text-muted); margin-bottom: 2rem;">
+          I am currently open for full-time job opportunities, consulting roles, and technical collaborations in Web Development.
+        </p>
+
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-info-text">
+              <label>Email Address</label>
+              <a href="mailto:mvsornabalaji@gmail.com">mvsornabalaji@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-info-text">
+              <label>Phone / WhatsApp</label>
+              <a href="tel:+919585740928">+91 95857 40928</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-info-text">
+              <label>Location</label>
+              <span>Tirunelveli,Tamil Nadu, India</span>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fab fa-linkedin"></i></div>
+            <div class="contact-info-text">
+              <label>LinkedIn</label>
+              <a href="https://linkedin.com/in/sornabalaji" target="_blank">linkedin.com/in/sornabalaji</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="fab fa-github"></i></div>
+            <div class="contact-info-text">
+              <label>GitHub</label>
+              <a href="https://github.com/mvsornabalaji" target="_blank">github.com/mvsornabalaji</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="glass-card">
+        <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Send a Message</h3>
+
+        <div id="formAlert" class="form-alert"></div>
+
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe" required>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="text" id="phone" name="phone" class="form-input" placeholder="+91 98765...">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" class="form-input" placeholder="Job Opportunity / Project Inquiry">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
